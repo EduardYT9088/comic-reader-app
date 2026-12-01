@@ -134,7 +134,12 @@ class _DetailScreenState extends State<DetailScreen> {
               if (chapters.isEmpty)
                 const Padding(
                   padding: EdgeInsets.symmetric(vertical: 24),
-                  child: Center(child: Text('No hay capítulos disponibles.')),
+                  child: Center(
+                    child: Text(
+                      'No hay capítulos disponibles en este proveedor.',
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
                 )
               else
                 ...List.generate(chapters.length, (index) {

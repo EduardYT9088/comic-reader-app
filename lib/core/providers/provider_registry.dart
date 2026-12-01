@@ -1,7 +1,9 @@
 import 'package:flutter/foundation.dart';
 
+import 'anilist_provider.dart';
 import 'comic_provider.dart';
 import 'json_api_provider.dart';
+import 'mangadex_provider.dart';
 import 'mock_demo_provider.dart';
 
 /// Central registry holding all configured [ComicProvider] instances and the
@@ -9,7 +11,12 @@ import 'mock_demo_provider.dart';
 class ProviderRegistry extends ChangeNotifier {
   ProviderRegistry({List<ComicProvider>? initialProviders})
       : _providers = List<ComicProvider>.from(
-          initialProviders ?? [MockDemoProvider()],
+          initialProviders ??
+              [
+                MangaDexProvider(),
+                AniListProvider(),
+                MockDemoProvider(),
+              ],
         ) {
     assert(_providers.isNotEmpty, 'At least one ComicProvider is required.');
     _activeProviderId = _providers.first.id;
