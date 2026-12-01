@@ -1,0 +1,15 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+.vscode/
+
+# Android generated files (regenerated in CI if absent)
+android/
+*.jks
+*.keystore
+local.properties
