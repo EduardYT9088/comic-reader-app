@@ -1,5 +1,11 @@
 include: package:flutter_lints/flutter.yaml
 
+analyzer:
+  errors:
+    # Flutter 3.47+ deprecates package:flutter/material.dart in favor of
+    # standalone material_ui; keep legacy import until full migration.
+    deprecated_member_use: ignore
+
 linter:
   rules:
     prefer_const_constructors: true

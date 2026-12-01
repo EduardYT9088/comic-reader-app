@@ -20,9 +20,9 @@ class MockDemoProvider extends ComicProvider {
   @override
   bool get isDemo => true;
 
-  static final List<_DemoSeries> _catalog = [
+  static const List<_DemoSeries> _catalog = [
     _DemoSeries(
-      title: const ComicTitle(
+      title: ComicTitle(
         id: 'serie-eclipse',
         title: 'Crónicas del Eclipse',
         providerId: 'mock-demo',
@@ -36,7 +36,7 @@ class MockDemoProvider extends ComicProvider {
       chapterCount: 8,
     ),
     _DemoSeries(
-      title: const ComicTitle(
+      title: ComicTitle(
         id: 'serie-neotokio',
         title: 'Protocolo Horizonte',
         providerId: 'mock-demo',
@@ -50,7 +50,7 @@ class MockDemoProvider extends ComicProvider {
       chapterCount: 6,
     ),
     _DemoSeries(
-      title: const ComicTitle(
+      title: ComicTitle(
         id: 'serie-torre',
         title: 'El Último Alquimista de la Torre',
         providerId: 'mock-demo',
@@ -64,7 +64,7 @@ class MockDemoProvider extends ComicProvider {
       chapterCount: 5,
     ),
     _DemoSeries(
-      title: const ComicTitle(
+      title: ComicTitle(
         id: 'serie-cancha',
         title: 'Tiempo Extra',
         providerId: 'mock-demo',
